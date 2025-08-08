@@ -64,7 +64,7 @@ export const RequestShow: React.FC<IResourceComponentsProps> = () => {
   const copyLinkToClipboard = () => {
     if (request) {
       navigator.clipboard.writeText(
-        `https://rsvquick.netlify.app/r/${request?.id}`
+        `https://localhost:5173/r/${request?.id}`
       );
       open?.({
         type: "success",
